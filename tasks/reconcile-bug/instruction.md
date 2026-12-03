@@ -28,7 +28,7 @@ Field meaning:
 2. Rows with status FAILED contribute to failed_count.
 3. Rows with status PENDING are ignored in all totals.
 4. Malformed rows (missing required fields or non-numeric amount) must be skipped.
-5. If the same tx_id appears more than once, keep only the row with the latest timestamp after normalizing timezones. Deduplication happens before status counting. So if the latest row is PENDING, that tx_id contributes to none of the totals (do not fall back to an older row).
+5. 5.If the same tx_id appears more than once, keep the latest row by timestamp. If the latest row is PENDING, fall back to the latest non-PENDING row for that tx_id if one exists.
 6. Print exactly one JSON object to stdout with these keys:
    - total_valid_amount (number)
    - valid_count (integer)
