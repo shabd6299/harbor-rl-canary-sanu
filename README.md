@@ -1,4 +1,4 @@
-# Harbor RL Submission — Aakash (@sanu)
+# Harbor RL Submission — SHABD (@sanu)
 
 ## 1. Loom Walkthrough Video
 - **Video URL:** [Watch 5-Minute Walkthrough](https://www.loom.com/share/YOUR_VIDEO_ID)
