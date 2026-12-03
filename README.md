@@ -1,7 +1,7 @@
 # Harbor RL Submission — SHABD (@sanu)
 
 ## 1. Loom Walkthrough Video
-- **Video URL:** [Watch 5-Minute Walkthrough](https://www.loom.com/share/YOUR_VIDEO_ID)
+- **Video URL:** [Watch 5-Minute Walkthrough](https://www.loom.com/share/40e2d23abe97499391a742b6cf9bb8bc)
 
 ## 2. Task & Calibration Summary
 - **Bug 1 (Easy):** CLI accepts `--csv` instead of required `--input`.
